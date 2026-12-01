@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-primary: 'Inter', sans-serif;
+  --font-fallback: Arial, Helvetica, sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary), var(--font-fallback);
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* a {
+  text-decoration: inherit;
+  color: inherit;
+} */
+
+button,
+select,
+input {
+  font-family: inherit;
+}

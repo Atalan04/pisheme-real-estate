@@ -239,13 +239,13 @@ Redux will manage the in-memory client state; persistence logic will synchronize
 
 ### Milestone 1 — Project Setup
 
-- Initialize React + TypeScript with Vite
-- Install and configure dependencies
-- Configure Tailwind CSS
-- Configure React Router
-- Set up the project folder structure
-- Configure the Redux Toolkit store and typed hooks
-- Configure TanStack React Query provider
+- Initialize React + TypeScript with Vite ✔️
+- Install and configure dependencies 
+- Configure Tailwind CSS ✔️
+- Configure React Router  ✔️
+- Set up the project folder structure ✔️
+- Configure the Redux Toolkit store and typed hooks ✔️
+- Configure TanStack React Query provider ✔️
 
 ### Milestone 2 — UI Development
 

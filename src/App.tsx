@@ -1,11 +1,17 @@
+import { BrowserRouter } from "react-router-dom";
+import Layout from "./components/layout/Layout";
+import Router from "./app/Router"
 
 function App() {
-
   return (
     <>
-     <h1>Propery</h1>
+      <BrowserRouter>
+        <Layout>
+          <Router/>
+        </Layout>
+      </BrowserRouter>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

@@ -1,10 +1,16 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.tsx'
+import React from "react";
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+interface ContainerProps {
+  children: React.ReactNode;
+  className?: string;
+}
+
+export function Container({ children, className = "" }: ContainerProps) {
+  return (
+    <div
+      className={`className="mx-auto mt-25 max-w-225 p-2.5 min-[601px]:max-[900px]:p-5 min-[901px]:p-0"  ${className}`}
+    >
+      {children}
+    </div>
+  );
+}
