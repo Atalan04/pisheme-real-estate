@@ -1,16 +1,21 @@
-import { useState } from "react";
+import { useState,useEffect } from "react";
 import { NavLink, Link } from "react-router-dom";
 import home from "../../assets/icons/home.png";
 import sun from "../../assets/icons/sun.png";
 import dark from "../../assets/icons/dark.png";
 import menu from "../../assets/icons/menu.png";
-
+import { toggleTheme } from "../../features/theme/themeSlice";
+import { useAppDispatch } from "../../hooks/reduxhooks";
+import { useAppSelector } from "../../hooks/reduxhooks";
 function Header() {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+  // const [isDarkMode, setIsDarkMode] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const toggleTheme = () => {
-    setIsDarkMode((prev) => !prev);
+  const dispatch = useAppDispatch();
+  const isDarkMode = useAppSelector((state) => state.theme.value);
+
+  const toggleThemeMode = () => {
+    dispatch(toggleTheme());
   };
 
   const toggleMenu = () => {
@@ -20,6 +25,14 @@ function Header() {
   const closeMenu = () => {
     setIsMenuOpen(false);
   };
+
+  useEffect(() => {
+  if (isDarkMode) {
+    document.documentElement.classList.add("dark");
+  } else {
+    document.documentElement.classList.remove("dark");
+  }
+}, [isDarkMode]);
 
   const navItems = [
     { name: "Home", path: "/" },
@@ -89,7 +102,7 @@ function Header() {
 
           <button
             type="button"
-            onClick={toggleTheme}
+            onClick={toggleThemeMode}
             aria-label="Toggle theme"
             className="flex items-center justify-center rounded-xl border border-orange-500/40 bg-rose-800/80 p-2.5 transition-all duration-300 hover:scale-105 hover:border-orange-500 active:scale-95"
           >
