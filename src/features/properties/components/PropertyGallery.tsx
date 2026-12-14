@@ -1,0 +1,1 @@
+//for  more than one image in productdetail

@@ -1,0 +1,1 @@
+// for seeing which teritory has how many properties in there.
