@@ -14,6 +14,7 @@
     "@reduxjs/toolkit": "^2.16.0",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-query": "^5.108.4",
+    "axios": "^1.22.0",
     "json-server": "^1.0.0-beta.15",
     "motion": "^14.14.0",
     "react": "^19.3.1",

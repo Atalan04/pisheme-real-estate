@@ -12,13 +12,13 @@ function AboutPage() {
             home or ready to sell a property, our team is here to guide you
             through every step with trusted advice and personalized support.
           </p>
-          <h2 className={"font-bold text-lkg pb-3 pt-4"}>Our Approach</h2>
+          <h2 className={"font-bold text-lg pb-3 pt-4"}>Our Approach</h2>
           <p>
             We combine local market knowledge, transparent communication, and a
             commitment to your goals to help you make confident real estate
             decisions.
           </p>
-          <h2 className={"font-bold text-lkg pb-3 pt-4"}>Our Mission</h2>
+          <h2 className={"font-bold text-lg pb-3 pt-4"}>Our Mission</h2>
           <p>
             Our mission is to make every property journey more straightforward
             and successful—from the first conversation to the final handshake.

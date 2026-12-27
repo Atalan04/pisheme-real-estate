@@ -8,11 +8,7 @@
       "avatar": "https://i.pravatar.cc/300?img=47",
       "agency": "Prime Haven Realty",
       "experience": 11,
-      "languages": [
-        "English",
-        "Arabic",
-        "French"
-      ]
+      "languages": ["English", "Arabic", "French"]
     },
     {
       "id": "agent-002",
@@ -22,10 +18,7 @@
       "avatar": "https://i.pravatar.cc/300?img=12",
       "agency": "Prime Haven Realty",
       "experience": 9,
-      "languages": [
-        "English",
-        "Arabic"
-      ]
+      "languages": ["English", "Arabic"]
     },
     {
       "id": "agent-003",
@@ -35,11 +28,7 @@
       "avatar": "https://i.pravatar.cc/300?img=44",
       "agency": "Prime Haven Properties",
       "experience": 7,
-      "languages": [
-        "English",
-        "Portuguese",
-        "Hindi"
-      ]
+      "languages": ["English", "Portuguese", "Hindi"]
     },
     {
       "id": "agent-004",
@@ -49,11 +38,7 @@
       "avatar": "https://i.pravatar.cc/300?img=13",
       "agency": "Prime Haven Realty",
       "experience": 14,
-      "languages": [
-        "English",
-        "Arabic",
-        "Urdu"
-      ]
+      "languages": ["English", "Arabic", "Urdu"]
     },
     {
       "id": "agent-005",
@@ -63,10 +48,7 @@
       "avatar": "https://i.pravatar.cc/300?img=49",
       "agency": "Prime Haven Properties",
       "experience": 6,
-      "languages": [
-        "English",
-        "Arabic"
-      ]
+      "languages": ["English", "Arabic"]
     },
     {
       "id": "agent-006",
@@ -76,11 +58,7 @@
       "avatar": "https://i.pravatar.cc/300?img=11",
       "agency": "Prime Haven Realty",
       "experience": 8,
-      "languages": [
-        "English",
-        "Hindi",
-        "Gujarati"
-      ]
+      "languages": ["English", "Hindi", "Gujarati"]
     },
     {
       "id": "agent-007",
@@ -90,11 +68,7 @@
       "avatar": "https://i.pravatar.cc/300?img=45",
       "agency": "Prime Haven Luxury",
       "experience": 12,
-      "languages": [
-        "English",
-        "Spanish",
-        "French"
-      ]
+      "languages": ["English", "Spanish", "French"]
     },
     {
       "id": "agent-008",
@@ -104,10 +78,7 @@
       "avatar": "https://i.pravatar.cc/300?img=15",
       "agency": "Prime Haven Luxury",
       "experience": 16,
-      "languages": [
-        "English",
-        "Arabic"
-      ]
+      "languages": ["English", "Arabic"]
     }
   ],
   "properties": [
@@ -129,7 +100,7 @@
       "latitude": 25.079839,
       "longitude": 55.138218,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-1-1",
+        "/images/properties/001.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-1-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-1-3"
       ],
@@ -165,7 +136,7 @@
       "latitude": 25.199673,
       "longitude": 55.273223,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-2-1",
+        "/images/properties/002.jpg",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-2-2",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-2-3"
       ],
@@ -201,7 +172,7 @@
       "latitude": 25.11326,
       "longitude": 55.142942,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-3-1",
+        "/images/properties/003.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-3-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-3-3"
       ],
@@ -239,7 +210,7 @@
       "latitude": 25.183416,
       "longitude": 55.267995,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-4-1",
+        "/images/properties/004.jpg",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-4-2",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-4-3"
       ],
@@ -274,7 +245,7 @@
       "latitude": 25.114978,
       "longitude": 55.244383,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-5-1",
+        "/images/properties/005.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-5-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-5-3"
       ],
@@ -312,7 +283,7 @@
       "latitude": 25.056822,
       "longitude": 55.267887,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-6-1",
+        "/images/properties/006.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-6-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-6-3"
       ],
@@ -348,7 +319,7 @@
       "latitude": 25.055664,
       "longitude": 55.210881,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-7-1",
+        "/images/properties/007.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-7-2",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-7-3"
       ],
@@ -383,7 +354,7 @@
       "latitude": 25.079088,
       "longitude": 55.131416,
       "images": [
-        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-8-1",
+        "/images/properties/008.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-8-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-8-3"
       ],
@@ -418,7 +389,7 @@
       "latitude": 25.202939,
       "longitude": 55.33818,
       "images": [
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-9-1",
+        "/images/properties/009.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-9-2",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-9-3"
       ],
@@ -454,7 +425,7 @@
       "latitude": 25.06246,
       "longitude": 55.176377,
       "images": [
-        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-10-1",
+        "/images/properties/010.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-10-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-10-3"
       ],
@@ -489,7 +460,7 @@
       "latitude": 25.046892,
       "longitude": 55.163446,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-11-1",
+        "/images/properties/011.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-11-2",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-11-3"
       ],
@@ -524,7 +495,7 @@
       "latitude": 25.016921,
       "longitude": 55.248972,
       "images": [
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-12-1",
+        "/images/properties/012.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-12-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-12-3"
       ],
@@ -559,7 +530,7 @@
       "latitude": 25.203627,
       "longitude": 55.259862,
       "images": [
-        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-13-1",
+        "/images/properties/013.jpg",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-13-2",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-13-3"
       ],
@@ -597,7 +568,7 @@
       "latitude": 25.108498,
       "longitude": 55.20074,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-14-1",
+        "/images/properties/014.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-14-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-14-3"
       ],
@@ -634,7 +605,7 @@
       "latitude": 25.159,
       "longitude": 55.304865,
       "images": [
-        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-15-1",
+        "/images/properties/015.jpg",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-15-2",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-15-3"
       ],
@@ -669,7 +640,7 @@
       "latitude": 25.214009,
       "longitude": 55.420205,
       "images": [
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-16-1",
+        "/images/properties/016.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-16-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-16-3"
       ],
@@ -706,7 +677,7 @@
       "latitude": 25.210404,
       "longitude": 55.23978,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-17-1",
+        "/images/properties/017.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-17-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-17-3"
       ],
@@ -741,7 +712,7 @@
       "latitude": 25.044467,
       "longitude": 55.22037,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-18-1",
+        "/images/properties/018.jpg",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-18-2",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-18-3"
       ],
@@ -778,7 +749,7 @@
       "latitude": 25.001797,
       "longitude": 55.291169,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-19-1",
+        "/images/properties/019.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-19-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-19-3"
       ],
@@ -816,7 +787,7 @@
       "latitude": 25.123963,
       "longitude": 55.383576,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-20-1",
+        "/images/properties/020.jpg",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-20-2",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-20-3"
       ],
@@ -851,7 +822,7 @@
       "latitude": 25.076829,
       "longitude": 55.141986,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-21-1",
+        "/images/properties/021.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-21-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-21-3"
       ],
@@ -889,7 +860,7 @@
       "latitude": 25.195765,
       "longitude": 55.275947,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-22-1",
+        "/images/properties/022.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-22-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-22-3"
       ],
@@ -927,7 +898,7 @@
       "latitude": 25.110466,
       "longitude": 55.137362,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-23-1",
+        "/images/properties/023.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-23-2",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-23-3"
       ],
@@ -965,7 +936,7 @@
       "latitude": 25.185211,
       "longitude": 55.266272,
       "images": [
-        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-24-1",
+        "/images/properties/024.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-24-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-24-3"
       ],
@@ -1003,7 +974,7 @@
       "latitude": 25.11141,
       "longitude": 55.248671,
       "images": [
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-25-1",
+        "/images/properties/025.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-25-2",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-25-3"
       ],
@@ -1040,7 +1011,7 @@
       "latitude": 25.061728,
       "longitude": 55.26599,
       "images": [
-        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-26-1",
+        "/images/properties/026.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-26-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-26-3"
       ],
@@ -1077,7 +1048,7 @@
       "latitude": 25.056051,
       "longitude": 55.207715,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-27-1",
+        "/images/properties/027.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-27-2",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-27-3"
       ],
@@ -1115,7 +1086,7 @@
       "latitude": 25.075428,
       "longitude": 55.133892,
       "images": [
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-28-1",
+        "/images/properties/028.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-28-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-28-3"
       ],
@@ -1151,7 +1122,7 @@
       "latitude": 25.207569,
       "longitude": 55.338988,
       "images": [
-        "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-29-1",
+        "/images/properties/029.jpg",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-29-2",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-29-3"
       ],
@@ -1188,7 +1159,7 @@
       "latitude": 25.0682,
       "longitude": 55.174016,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-30-1",
+        "/images/properties/030.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-30-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-30-3"
       ],
@@ -1224,7 +1195,7 @@
       "latitude": 25.044479,
       "longitude": 55.168921,
       "images": [
-        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-31-1",
+        "/images/properties/031.jpg",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-31-2",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-31-3"
       ],
@@ -1259,7 +1230,7 @@
       "latitude": 25.012928,
       "longitude": 55.247073,
       "images": [
-        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-32-1",
+        "/images/properties/032.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-32-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-32-3"
       ],
@@ -1296,7 +1267,7 @@
       "latitude": 25.206953,
       "longitude": 55.261351,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-33-1",
+        "/images/properties/033.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-33-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-33-3"
       ],
@@ -1331,7 +1302,7 @@
       "latitude": 25.113361,
       "longitude": 55.19717,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-34-1",
+        "/images/properties/034.jpg",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-34-2",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-34-3"
       ],
@@ -1366,7 +1337,7 @@
       "latitude": 25.16111,
       "longitude": 55.306957,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-35-1",
+        "/images/properties/035.jpg",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-35-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-35-3"
       ],
@@ -1402,7 +1373,7 @@
       "latitude": 25.21432,
       "longitude": 55.422423,
       "images": [
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-36-1",
+        "/images/properties/036.jpg",
         "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-36-2",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-36-3"
       ],
@@ -1437,7 +1408,7 @@
       "latitude": 25.214496,
       "longitude": 55.236503,
       "images": [
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-37-1",
+        "/images/properties/037.jpg",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-37-2",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-37-3"
       ],
@@ -1473,7 +1444,7 @@
       "latitude": 25.043505,
       "longitude": 55.219925,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-38-1",
+        "/images/properties/038.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-38-2",
         "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-38-3"
       ],
@@ -1511,7 +1482,7 @@
       "latitude": 25.003144,
       "longitude": 55.287395,
       "images": [
-        "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-39-1",
+        "/images/properties/039.jpg",
         "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-39-2",
         "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-39-3"
       ],
@@ -1549,7 +1520,7 @@
       "latitude": 25.118159,
       "longitude": 55.378411,
       "images": [
-        "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-40-1",
+        "/images/properties/040.jpg",
         "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-40-2",
         "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85&ixlib=rb-4.1.0&ixid=seed-40-3"
       ],

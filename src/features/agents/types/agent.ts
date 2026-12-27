@@ -1,4 +1,4 @@
-interface Agents {
+interface Agent {
   id: string;
   name: string;
   email: string;
@@ -10,4 +10,4 @@ interface Agents {
 }
 
 
-export type {Agents}
+export type {Agent}
