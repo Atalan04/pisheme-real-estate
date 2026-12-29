@@ -6,6 +6,7 @@ import Search from "../components/ui/Search";
 import PropertyGrid from "../features/properties/components/PropertyGrid";
 import { getProperties } from "../features/properties/services/propertyService";
 import { getAgents } from "../features/agents/services/agentService";
+import { filterProperties } from "../features/properties/components/PropertyFilters";
 
 const itemsPerPage = 12;
 
@@ -20,17 +21,7 @@ function PropertiesPage() {
     getAgents().then(setAgents);
   }, []);
 
-  const searchText = query.trim().toLowerCase();
-  const result = properties.filter(
-    (property) =>
-      property.title.toLowerCase().includes(searchText) ||
-      property.city.toLowerCase().includes(searchText) ||
-      property.purpose.toLowerCase().includes(searchText) ||
-      property.propertyType.toLowerCase().includes(searchText) ||
-      property.address.toLowerCase().includes(searchText) ||
-      String(property.price).includes(searchText),
-  );
-
+  const result = filterProperties(properties, query);
   const totalPages = Math.ceil(result.length / itemsPerPage);
   const currentItems = result.slice(
     (currentPage - 1) * itemsPerPage,
