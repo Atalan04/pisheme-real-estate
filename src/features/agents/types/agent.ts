@@ -5,8 +5,8 @@ interface Agent {
   phone: string;
   avatar: string;
   agency: string;
-  experience: string;
-  languages: string;
+  experience: number;
+  languages: string[];
 }
 
 

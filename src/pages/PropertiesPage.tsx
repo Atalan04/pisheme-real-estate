@@ -7,6 +7,7 @@ import PropertyGrid from "../features/properties/components/PropertyGrid";
 import { getProperties } from "../features/properties/services/propertyService";
 import { getAgents } from "../features/agents/services/agentService";
 import { filterProperties } from "../features/properties/components/PropertyFilters";
+import { filterAgents } from "../features/agents/components/AgentFilter";
 
 const itemsPerPage = 12;
 
@@ -21,7 +22,21 @@ function PropertiesPage() {
     getAgents().then(setAgents);
   }, []);
 
-  const result = filterProperties(properties, query);
+const matchingPropertyIds = new Set(
+  filterProperties(properties, query).map((property) => property.id),
+);
+
+
+const matchingAgentIds = new Set(
+  filterAgents(agents, query).map((agent) => agent.id),
+);
+
+const result = properties.filter(
+  (property) =>
+    matchingPropertyIds.has(property.id) ||
+    matchingAgentIds.has(property.agentId),
+);
+
   const totalPages = Math.ceil(result.length / itemsPerPage);
   const currentItems = result.slice(
     (currentPage - 1) * itemsPerPage,
