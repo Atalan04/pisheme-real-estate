@@ -1,39 +1,40 @@
-import { useState } from "react";
+type SearchProps = {
+  value: string;
+  onChange: (value: string) => void;
+  onSearch?: () => void;
+  placeholder?: string;
+};
 
-function Search() {
-  const [search, setSearch] = useState("");
-
-  const changeHandler = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setSearch(e.target.value);
-  };
-
-  const clickHandler = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    console.log("first");
-  };
-
-  const deletehandler = () => {
-    setSearch("");
-  };
-
+function Search({
+  value,
+  onChange,
+  onSearch,
+  placeholder = "Search here",
+}: SearchProps) {
   return (
-    <div
-      className=" border-2 border-gray-500 dark:border-gray-300
-w-fit rounded"
-    >
-      <form onSubmit={clickHandler}>
+    <div className="w-fit rounded border-2 border-gray-500 dark:border-gray-300">
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          onSearch?.();
+        }}
+        role="search"
+      >
         <input
-          type="saerch"
+          type="search"
           name="search"
-          value={search}
-          placeholder="Search here"
-          onChange={changeHandler}
-          className="outline-none"
+          value={value}
+          placeholder={placeholder}
+          aria-label={placeholder}
+          onChange={(e) => onChange(e.target.value)}
+          className="w-100 pl-2 focus-visible:outline-2 dark:text-blue-200"
         />
-        <button onClick={deletehandler} type="button">
-          ❌
-        </button>
-        <button type="submit">🔎</button>
+
+         {onSearch && (
+          <button type="submit" aria-label="Submit search">
+            🔎
+          </button>
+        )} 
       </form>
     </div>
   );
