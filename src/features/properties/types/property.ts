@@ -8,7 +8,7 @@ interface Property {
   propertyType: string;
   bedrooms: number;
   bathrooms: number;
-  ara: number;
+  area: number;
   areaUnit: string;
   city: string;
   community: string;

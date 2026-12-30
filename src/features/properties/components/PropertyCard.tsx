@@ -1,5 +1,8 @@
+import { useState } from "react";
+
 import type { Property } from "../types/property";
 import type { Agent } from "../../agents/types/agent";
+import PropertyDetailsPage from "./PropertyDetailsPage";
 
 type PropertyCardProps = {
   data: Property;
@@ -9,7 +12,11 @@ type PropertyCardProps = {
 function PropertyCard({ data, agent }: PropertyCardProps) {
   const { title, purpose, images, propertyType, price, city, currency } = data;
   const { name, avatar } = agent;
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
+  const toggleModal = () => {
+    setIsModalOpen(true);
+  };
   return (
     <div className="container bg-yellow-100 w-full flex-col rounded-xl border border-gray-400 p-4 shadow-sm dark:border-blue-200 dark:bg-black">
       <div>
@@ -18,7 +25,11 @@ function PropertyCard({ data, agent }: PropertyCardProps) {
           <span className="text-s font-medium">{purpose}</span>
         </div>
         <div className=" object-cover ">
-          <img src={images[0]} alt={title} className="rounded-xl aspect-16/10" />
+          <img
+            src={images[0]}
+            alt={title}
+            className="rounded-xl aspect-16/10"
+          />
         </div>
         <div className="flex justify-between gap-2 text-sm dark:text-orange-300">
           <span>{propertyType}</span>
@@ -33,8 +44,12 @@ function PropertyCard({ data, agent }: PropertyCardProps) {
           <h4>{name}</h4>
         </div>
         <div className="flex justify-center bg-rose-900 rounded-xl text-orange-300 mt-2">
-          <button>See Details</button>
+          <button onClick={toggleModal}>See Details</button>
+          
         </div>
+        {isModalOpen && (
+            <PropertyDetailsPage data={data} agent={agent} setIsModalOpen={setIsModalOpen}  />
+          )}
       </div>
     </div>
   );
