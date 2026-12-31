@@ -1,13 +1,13 @@
 import { BrowserRouter } from "react-router-dom";
 import Layout from "./components/layout/Layout";
-import Router from "./app/Router"
+import Router from "./app/router";
 
 function App() {
   return (
     <>
       <BrowserRouter>
         <Layout>
-          <Router/>
+          <Router />
         </Layout>
       </BrowserRouter>
     </>
